@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="9OUR Indian Restaurant — Melbourne's premier fine-dining Indian cuisine. Authentic flavours, royal ambiance, daily specials. Book your table today.">
+  <meta name="keywords" content="Indian Restaurant Melbourne, fine dining Indian Melbourne, authentic Indian food, 9OUR restaurant, Indian cuisine Melbourne">
+  <meta name="author" content="9OUR Indian Restaurant">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="AU-VIC">
+  <meta name="geo.placename" content="Melbourne">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="9OUR Indian Restaurant | Fine Dining in Melbourne">
+  <meta property="og:description" content="Experience royal Indian cuisine in the heart of Melbourne. Daily specials, curated menus, and unforgettable dining.">
+  <meta property="og:locale" content="en_AU">
+
+  <title>9OUR Indian Restaurant | Premium Indian Dining in Melbourne, Australia</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured Data: Local Business (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "9OUR Indian Restaurant",
+    "image": "https://9our.com.au/images/logo.png",
+    "description": "Premium fine-dining Indian restaurant in Melbourne offering authentic royal cuisine, daily specials, and an elegant dining experience.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Collins Street",
+      "addressLocality": "Melbourne",
+      "addressRegion": "VIC",
+      "postalCode": "3000",
+      "addressCountry": "AU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -37.8136,
+      "longitude": 144.9631
+    },
+    "url": "https://9our.com.au",
+    "telephone": "+61-3-9123-4567",
+    "priceRange": "$$$",
+    "servesCuisine": ["Indian", "North Indian", "South Indian", "Fine Dining"],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "12:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday", "Saturday"],
+        "opens": "12:00",
+        "closes": "23:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "12:00",
+        "closes": "21:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "847"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ============================================================
+       STICKY HEADER & NAVIGATION
+       ============================================================ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <!-- Logo -->
+      <a href="#hero" class="header__logo" aria-label="9OUR Indian Restaurant — Home">
+        <img
+          src="images/logo.png"
+          alt="9OUR Indian Restaurant"
+          class="header__logo-img"
+          width="260"
+          height="76"
+          fetchpriority="high"
+        >
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="header__nav" id="mainNav" aria-label="Main navigation">
+        <ul class="header__nav-list">
+          <li><a href="#hero" class="header__nav-link active">Home</a></li>
+          <li><a href="#offers" class="header__nav-link">Offers</a></li>
+          <li><a href="#menu" class="header__nav-link">Menu</a></li>
+          <li><a href="#testimonials" class="header__nav-link">Reviews</a></li>
+          <li><a href="#contact" class="header__nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- CTA & Mobile Toggle -->
+      <div class="header__actions">
+        <a href="#contact" class="btn btn--primary btn--sm">Book a Table</a>
+        <button class="header__hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION — Multi-Layer Interactive Carousel
+         ============================================================ -->
+    <section class="hero" id="hero" aria-label="Welcome to 9OUR Indian Restaurant">
+      <!-- Background carousel layers -->
+      <div class="hero__carousel" id="heroCarousel" aria-hidden="true">
+        <div class="hero__slide hero__slide--active" data-slide="0">
+          <div class="hero__slide-bg" style="--slide-hue: 220;"></div>
+          <div class="hero__slide-pattern"></div>
+        </div>
+        <div class="hero__slide" data-slide="1">
+          <div class="hero__slide-bg" style="--slide-hue: 35;"></div>
+          <div class="hero__slide-pattern"></div>
+        </div>
+        <div class="hero__slide" data-slide="2">
+          <div class="hero__slide-bg" style="--slide-hue: 260;"></div>
+          <div class="hero__slide-pattern"></div>
+        </div>
+      </div>
+
+      <!-- Decorative perspective layers -->
+      <div class="hero__perspective">
+        <div class="hero__layer hero__layer--back"></div>
+        <div class="hero__layer hero__layer--mid"></div>
+        <div class="hero__layer hero__layer--front"></div>
+      </div>
+
+      <!-- Hero content -->
+      <div class="container hero__content">
+        <div class="hero__badge reveal">Melbourne's Finest Indian Dining</div>
+        <h1 class="hero__title reveal">
+          A Royal Feast<br>
+          <span class="hero__title-accent">Awaits You</span>
+        </h1>
+        <p class="hero__subtitle reveal">
+          Experience the grandeur of authentic Indian cuisine crafted with passion,
+          precision, and centuries of culinary heritage — right in the heart of Melbourne.
+        </p>
+        <div class="hero__ctas reveal">
+          <a href="#contact" class="btn btn--primary btn--lg">Book a Table</a>
+          <a href="#menu" class="btn btn--outline btn--lg">View Menu</a>
+        </div>
+
+        <!-- Carousel indicators & labels -->
+        <div class="hero__indicators" role="tablist" aria-label="Hero carousel">
+          <button class="hero__indicator hero__indicator--active" data-target="0" role="tab" aria-selected="true" aria-label="Slide 1: Signature Dishes">
+            <span class="hero__indicator-label">Signature Dishes</span>
+          </button>
+          <button class="hero__indicator" data-target="1" role="tab" aria-selected="false" aria-label="Slide 2: Royal Ambiance">
+            <span class="hero__indicator-label">Royal Ambiance</span>
+          </button>
+          <button class="hero__indicator" data-target="2" role="tab" aria-selected="false" aria-label="Slide 3: Authentic Flavours">
+            <span class="hero__indicator-label">Authentic Flavours</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DAILY OFFERS & DIGITAL MARKETING BANNER
+         Easily customisable via data attributes in script.js
+         ============================================================ -->
+    <section class="offers" id="offers" aria-labelledby="offers-heading">
+      <div class="container">
+        <div class="offers__banner reveal" id="offersBanner">
+          <div class="offers__icon" aria-hidden="true">✦</div>
+          <div class="offers__content">
+            <span class="offers__label" id="offerLabel">Today's Special</span>
+            <h2 class="offers__title" id="offerTitle">20% Off All Thali Combos</h2>
+            <p class="offers__desc" id="offerDesc">Valid today only — dine-in &amp; takeaway. Use code <strong>9OUR20</strong> at checkout.</p>
+          </div>
+          <div class="offers__timer" id="offerTimer" aria-label="Offer countdown">
+            <div class="offers__timer-block">
+              <span class="offers__timer-num" id="timerHours">00</span>
+              <span class="offers__timer-unit">Hrs</span>
+            </div>
+            <span class="offers__timer-sep">:</span>
+            <div class="offers__timer-block">
+              <span class="offers__timer-num" id="timerMinutes">00</span>
+              <span class="offers__timer-unit">Min</span>
+            </div>
+            <span class="offers__timer-sep">:</span>
+            <div class="offers__timer-block">
+              <span class="offers__timer-num" id="timerSeconds">00</span>
+              <span class="offers__timer-unit">Sec</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn--gold btn--sm offers__cta">Claim Offer</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         INTERACTIVE RESTAURANT MENU
+         ============================================================ -->
+    <section class="menu" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Curated Selection</span>
+          <h2 class="section-header__title" id="menu-heading">Our Menu</h2>
+          <p class="section-header__desc">Every dish tells a story — crafted from family recipes and the finest ingredients.</p>
+        </div>
+
+        <!-- Menu category tabs -->
+        <div class="menu__tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="menu__tab menu__tab--active" role="tab" aria-selected="true" data-category="appetizers">Appetizers</button>
+          <button class="menu__tab" role="tab" aria-selected="false" data-category="mains">Mains</button>
+          <button class="menu__tab" role="tab" aria-selected="false" data-category="desserts">Desserts</button>
+          <button class="menu__tab" role="tab" aria-selected="false" data-category="beverages">Beverages</button>
+        </div>
+
+        <!-- Menu panels -->
+        <div class="menu__panels">
+
+          <!-- Appetizers -->
+          <div class="menu__panel menu__panel--active" id="panel-appetizers" role="tabpanel" aria-labelledby="tab-appetizers">
+            <div class="menu__grid">
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Samosa Chaat Royale</h3>
+                  <span class="menu__item-price">$16</span>
+                </div>
+                <p class="menu__item-desc">Crisp samosas topped with spiced chickpeas, tamarind chutney, and mint yoghurt.</p>
+                <span class="menu__item-tag">Chef's Pick</span>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Tandoori Prawn Skewers</h3>
+                  <span class="menu__item-price">$22</span>
+                </div>
+                <p class="menu__item-desc">Jumbo prawns marinated in Kashmiri chilli and char-grilled in our clay oven.</p>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Paneer Tikka Lababdar</h3>
+                  <span class="menu__item-price">$18</span>
+                </div>
+                <p class="menu__item-desc">Cottage cheese cubes in a rich tomato-cashew gravy with fenugreek.</p>
+                <span class="menu__item-tag menu__item-tag--veg">Vegetarian</span>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Lamb Seekh Kebab</h3>
+                  <span class="menu__item-price">$20</span>
+                </div>
+                <p class="menu__item-desc">Minced lamb blended with herbs and spices, grilled on skewers.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Mains -->
+          <div class="menu__panel" id="panel-mains" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Butter Chicken Royale</h3>
+                  <span class="menu__item-price">$28</span>
+                </div>
+                <p class="menu__item-desc">Tender chicken in a velvety tomato-butter sauce — our signature dish.</p>
+                <span class="menu__item-tag">Signature</span>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Lamb Rogan Josh</h3>
+                  <span class="menu__item-price">$32</span>
+                </div>
+                <p class="menu__item-desc">Slow-braised lamb in aromatic Kashmiri spices with caramelised onions.</p>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Palak Paneer</h3>
+                  <span class="menu__item-price">$24</span>
+                </div>
+                <p class="menu__item-desc">Fresh spinach purée with hand-crafted paneer and roasted garlic.</p>
+                <span class="menu__item-tag menu__item-tag--veg">Vegetarian</span>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Hyderabadi Biryani</h3>
+                  <span class="menu__item-price">$30</span>
+                </div>
+                <p class="menu__item-desc">Fragrant basmati rice layered with spiced lamb, saffron, and fried onions.</p>
+                <span class="menu__item-tag">Chef's Pick</span>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Goan Fish Curry</h3>
+                  <span class="menu__item-price">$29</span>
+                </div>
+                <p class="menu__item-desc">Barramundi in coconut-tamarind curry with curry leaves and mustard seeds.</p>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Dal Makhani</h3>
+                  <span class="menu__item-price">$19</span>
+                </div>
+                <p class="menu__item-desc">Black lentils slow-cooked overnight with cream, butter, and spices.</p>
+                <span class="menu__item-tag menu__item-tag--veg">Vegetarian</span>
+              </article>
+            </div>
+          </div>
+
+          <!-- Desserts -->
+          <div class="menu__panel" id="panel-desserts" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Gulab Jamun Soufflé</h3>
+                  <span class="menu__item-price">$14</span>
+                </div>
+                <p class="menu__item-desc">Warm milk dumplings reimagined as a light soufflé with rose-scented syrup.</p>
+                <span class="menu__item-tag">Signature</span>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Kulfi Trio</h3>
+                  <span class="menu__item-price">$12</span>
+                </div>
+                <p class="menu__item-desc">Pistachio, mango, and saffron-cardamom artisan kulfi on a silver platter.</p>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Rasmalai Cheesecake</h3>
+                  <span class="menu__item-price">$15</span>
+                </div>
+                <p class="menu__item-desc">East meets West — creamy cheesecake infused with cardamom and saffron milk.</p>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Gajar Halwa</h3>
+                  <span class="menu__item-price">$11</span>
+                </div>
+                <p class="menu__item-desc">Slow-cooked carrot pudding with ghee, nuts, and a hint of rose water.</p>
+                <span class="menu__item-tag menu__item-tag--veg">Vegetarian</span>
+              </article>
+            </div>
+          </div>
+
+          <!-- Beverages -->
+          <div class="menu__panel" id="panel-beverages" role="tabpanel" hidden>
+            <div class="menu__grid">
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Mango Lassi</h3>
+                  <span class="menu__item-price">$8</span>
+                </div>
+                <p class="menu__item-desc">Alphonso mango blended with yoghurt, cardamom, and a touch of saffron.</p>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Masala Chai</h3>
+                  <span class="menu__item-price">$6</span>
+                </div>
+                <p class="menu__item-desc">Traditional spiced tea brewed with ginger, cloves, and star anise.</p>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Royal Paan Mocktail</h3>
+                  <span class="menu__item-price">$12</span>
+                </div>
+                <p class="menu__item-desc">Betel leaf infused mocktail with rose, fennel, and pomegranate — our house creation.</p>
+                <span class="menu__item-tag">Signature</span>
+              </article>
+              <article class="menu__item reveal">
+                <div class="menu__item-header">
+                  <h3 class="menu__item-name">Kingfisher Premium Lager</h3>
+                  <span class="menu__item-price">$10</span>
+                </div>
+                <p class="menu__item-desc">Crisp Indian lager — the perfect companion to spicy cuisine.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         NEWSLETTER LEAD CAPTURE
+         ============================================================ -->
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter__inner reveal">
+          <div class="newsletter__text">
+            <span class="section-header__eyebrow">Stay Connected</span>
+            <h2 class="section-header__title section-header__title--light" id="newsletter-heading">Join the 9OUR Family</h2>
+            <p class="newsletter__desc">Be the first to know about exclusive offers, new menu launches, and special events.</p>
+          </div>
+          <form class="newsletter__form" id="newsletterForm" novalidate>
+            <div class="newsletter__field">
+              <label for="emailInput" class="sr-only">Email address</label>
+              <input
+                type="email"
+                id="emailInput"
+                name="email"
+                class="newsletter__input"
+                placeholder="Enter your email address"
+                required
+                autocomplete="email"
+                aria-describedby="emailError"
+              >
+              <button type="submit" class="btn btn--gold">Subscribe</button>
+            </div>
+            <p class="newsletter__error" id="emailError" role="alert" aria-live="polite"></p>
+            <p class="newsletter__success" id="emailSuccess" role="status" aria-live="polite"></p>
+            <p class="newsletter__privacy">We respect your privacy. Unsubscribe anytime.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+         ============================================================ -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Guest Experiences</span>
+          <h2 class="section-header__title" id="testimonials-heading">What Our Guests Say</h2>
+          <p class="section-header__desc">Rated among Melbourne's top Indian restaurants by diners and critics alike.</p>
+        </div>
+
+        <div class="testimonials__grid">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              "An absolutely transcendent dining experience. The Butter Chicken Royale is the best I've had outside of Delhi. The ambiance feels like stepping into a royal palace."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">SM</div>
+              <div>
+                <cite class="testimonial-card__name">Sarah Mitchell</cite>
+                <span class="testimonial-card__meta">Food Critic · Melbourne</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              "We celebrated our anniversary here and it was magical. Impeccable service, stunning presentation, and flavours that transport you straight to India. Already booked our next visit!"
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">RP</div>
+              <div>
+                <cite class="testimonial-card__name">Raj &amp; Priya Sharma</cite>
+                <span class="testimonial-card__meta">Regular Guests · South Yarra</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              "The Hyderabadi Biryani alone is worth the trip. 9OUR has set a new standard for Indian fine dining in Melbourne — sophisticated, authentic, and unforgettable."
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">JL</div>
+              <div>
+                <cite class="testimonial-card__name">James Liu</cite>
+                <span class="testimonial-card__meta">Google Review · 5★</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT & LOCATION
+         ============================================================ -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-header__eyebrow">Visit Us</span>
+          <h2 class="section-header__title" id="contact-heading">Find 9OUR in Melbourne</h2>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Contact details -->
+          <div class="contact__info reveal">
+            <div class="contact__card">
+              <div class="contact__icon" aria-hidden="true">📍</div>
+              <div>
+                <h3 class="contact__label">Address</h3>
+                <address class="contact__value">
+                  123 Collins Street<br>
+                  Melbourne VIC 3000<br>
+                  Australia
+                </address>
+              </div>
+            </div>
+            <div class="contact__card">
+              <div class="contact__icon" aria-hidden="true">📞</div>
+              <div>
+                <h3 class="contact__label">Phone</h3>
+                <a href="tel:+61391234567" class="contact__value contact__link">+61 3 9123 4567</a>
+              </div>
+            </div>
+            <div class="contact__card">
+              <div class="contact__icon" aria-hidden="true">✉️</div>
+              <div>
+                <h3 class="contact__label">Email</h3>
+                <a href="mailto:hello@9our.com.au" class="contact__value contact__link">hello@9our.com.au</a>
+              </div>
+            </div>
+            <div class="contact__card">
+              <div class="contact__icon" aria-hidden="true">🕐</div>
+              <div>
+                <h3 class="contact__label">Opening Hours</h3>
+                <dl class="contact__hours">
+                  <div><dt>Mon – Thu</dt><dd>12:00 PM – 10:00 PM</dd></div>
+                  <div><dt>Fri – Sat</dt><dd>12:00 PM – 11:00 PM</dd></div>
+                  <div><dt>Sunday</dt><dd>12:00 PM – 9:00 PM</dd></div>
+                </dl>
+              </div>
+            </div>
+            <a href="tel:+61391234567" class="btn btn--primary btn--lg contact__book">Book a Table Now</a>
+          </div>
+
+          <!-- Google Map embed -->
+          <div class="contact__map reveal">
+            <iframe
+              title="9OUR Indian Restaurant location on Google Maps"
+              src="https://maps.google.com/maps?q=Collins+Street+Melbourne+Australia&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand column -->
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo">
+            <img
+              src="images/logo.png"
+              alt="9OUR Indian Restaurant"
+              class="footer__logo-img"
+              width="230"
+              height="68"
+              loading="lazy"
+            >
+          </a>
+          <p class="footer__tagline">Premium Indian dining in the heart of Melbourne. Where tradition meets elegance.</p>
+          <!-- Social media icons -->
+          <div class="footer__social" aria-label="Social media links">
+            <a href="#" class="footer__social-link" aria-label="Follow us on Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Follow us on Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Follow us on TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div class="footer__links">
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#offers">Daily Offers</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact summary -->
+        <div class="footer__links">
+          <h3 class="footer__heading">Contact</h3>
+          <ul>
+            <li>123 Collins Street, Melbourne</li>
+            <li><a href="tel:+61391234567">+61 3 9123 4567</a></li>
+            <li><a href="mailto:hello@9our.com.au">hello@9our.com.au</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; <span id="copyrightYear"></span> 9OUR Indian Restaurant. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
